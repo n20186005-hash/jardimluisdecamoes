@@ -347,7 +347,7 @@
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies."
+        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies. Ao selecionar a ligação da meteorologia, abre o sítio do Instituto Português do Mar e da Atmosfera (IPMA)."
       },
       {
         "heading": "4. Your Rights",
@@ -434,7 +434,7 @@
   "facilities": {
     "title": "Serviços e Comodidades nas Proximidades",
     "subtitle": "O jardim está no centro de Leiria, rodeado de serviços essenciais. Listamos apenas tipos de serviços — sem recomendar estabelecimentos específicos.",
-    "neutralNote": "Site de divulgação sem fins lucrativos: apresentamos tipos de serviços disponíveis na zona, sem sugerir marcas ou estabelecimentos concretos.",
+    "neutralNote": "Site de divulgação: apresentamos tipos de serviços disponíveis na zona, sem sugerir marcas ou estabelecimentos concretos.",
     "items": [
       {
         "title": "Casas de Banho / WC",
@@ -528,7 +528,7 @@
   },
   "sources": {
     "title": "Fontes e Referências",
-    "note": "Esta é uma página informativa, sem fins lucrativos, mantida pela comunidade. O conteúdo foi compilado a partir de fontes oficiais públicas e informações locais, procurando manter-se neutro e verificável.",
+    "note": "Esta é uma página informativa mantida pela comunidade. O conteúdo foi compilado a partir de fontes oficiais públicas e informações locais, procurando manter-se neutro e verificável.",
     "officialLabel": "Portais oficiais de informação",
     "lastUpdated": "Última atualização: 4 de setembro de 2026"
   }

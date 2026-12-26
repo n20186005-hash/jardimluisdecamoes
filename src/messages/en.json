@@ -347,7 +347,7 @@
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies."
+        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies. The weather link opens the Portuguese Institute for Sea and Atmosphere (IPMA) website when selected."
       },
       {
         "heading": "4. Your Rights",
@@ -434,7 +434,7 @@
   "facilities": {
     "title": "Nearby Facilities & Services",
     "subtitle": "The garden sits in the centre of Leiria, surrounded by essential services. We only list types of services — no specific businesses are recommended.",
-    "neutralNote": "This is a non-profit information website: we present the types of services available nearby, without endorsing any brands or specific venues.",
+    "neutralNote": "This is an information website: we present the types of services available nearby, without endorsing any brands or specific venues.",
     "items": [
       {
         "title": "Public Toilets / WC",
@@ -528,7 +528,7 @@
   },
   "sources": {
     "title": "Sources & References",
-    "note": "This is a non-profit, community-maintained guide. It was compiled from publicly available official sources and local information, keeping the content neutral and verifiable.",
+    "note": "This is a community-maintained guide. It was compiled from publicly available official sources and local information, keeping the content neutral and verifiable.",
     "officialLabel": "Official information portals",
     "lastUpdated": "Last updated: 4 September 2026"
   }
