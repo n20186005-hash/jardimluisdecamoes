@@ -72,6 +72,7 @@ export default async function RelatedGuides() {
             })}
           </div>
           <a href={guidesIndexHref} className="inline-block mt-8 rounded-lg px-6 py-3 font-semibold" style={{ background: 'var(--accent)', color: '#fff' }}>{t?.cta} →</a>
+          <a className="inline-block mt-3 px-6 py-3 font-semibold underline" href={guideHref('leiria-travel-map')} lang={locale === 'mwl' ? 'pt' : locale}>{locale === 'zh' ? '莱里亚地图 · 五条路线' : locale === 'en' ? 'Leiria map · 5 routes' : 'Mapa de Leiria · 5 percursos'}{locale === 'mwl' ? ' (PT)' : ''} →</a>
         </div>
       </div>
     </section>

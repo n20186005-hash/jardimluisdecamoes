@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/leiria-em-1-dia',
     '/jardim-luis-de-camoes-historia',
     '/guias',
+    '/guias/leiria-travel-map',
     ...expandedGuides.map((g) => `/guias/${g.slug}`),
     '/privacy-policy',
     '/terms-of-service',
@@ -35,9 +36,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
         'x-default': `${baseUrl}/pt${route}`,
       };
 
+      if (route === '/guias/leiria-travel-map') delete languages.mwl;
       sitemap.push({
         url,
-        lastModified: new Date(isGuia ? '2026-11-11' : '2026-10-08'),
+        lastModified: route === '/guias/leiria-travel-map' ? undefined : new Date(isGuia ? '2026-11-11' : '2026-10-08'),
         changeFrequency: route === '' ? 'weekly' : 'monthly',
         priority:
           route === ''

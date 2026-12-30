@@ -9,6 +9,7 @@ export const routing = defineRouting({
   },
   pathnames: {
     '/': '/',
+    '/guias/leiria-travel-map': '/guias/leiria-travel-map',
     '/privacy-policy': '/privacy-policy',
     '/terms-of-service': '/terms-of-service',
     '/cookie-settings': '/cookie-settings',

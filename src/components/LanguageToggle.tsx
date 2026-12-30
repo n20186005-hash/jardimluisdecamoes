@@ -31,7 +31,8 @@ export default function LanguageToggle() {
   function switchLocale(next: Locale) {
     setOpen(false);
     if (next === locale) return;
-    router.replace(pathname, { locale: next });
+    const target = pathname === '/guias/leiria-travel-map' && next === 'mwl' ? 'pt' : next;
+    router.replace(pathname, { locale: target });
   }
 
   return (
@@ -74,7 +75,7 @@ export default function LanguageToggle() {
               onMouseEnter={(e) => (e.currentTarget.style.background = 'var(--bg-tertiary)')}
               onMouseLeave={(e) => (e.currentTarget.style.background = 'transparent')}
             >
-              {labels[loc]}
+              {labels[loc]}{pathname === '/guias/leiria-travel-map' && loc === 'mwl' ? ' → PT' : ''}
             </button>
           ))}
         </div>
